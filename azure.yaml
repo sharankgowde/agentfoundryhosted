@@ -1,0 +1,13 @@
+name: agentfoundryhosted
+
+services:
+	agentfoundryhosted:
+		project: .
+		host: azure.ai.agent
+		language: docker
+		config:
+			startupCommand: python main.py
+			container:
+				resources:
+					cpu: "1.0"
+					memory: 2Gi

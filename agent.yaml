@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/microsoft/AgentSchema/refs/heads/main/schemas/v1.0/ContainerAgent.yaml
+
+kind: hosted
+name: agentfoundryhosted
+description: Minimal Foundry hosted agent for frontend or API consumption.
+protocols:
+  - protocol: responses
+    version: v1
+code_configuration:
+  runtime: python_3_13
+  entry_point: main.py

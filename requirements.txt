@@ -1,0 +1,8 @@
+openai
+python-dotenv
+fastapi
+uvicorn
+azure-identity
+agent-framework
+agent-framework-foundry
+agent-framework-foundry-hosting
